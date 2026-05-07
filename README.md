@@ -1,27 +1,77 @@
-## Hi there 👋, I'm Manasa!
+# Hi there 👋 I'm Manasa
 
-Welcome to my Github profile! I'm a passionate "software developer" with experience in  Java, Spring Boot, Angular, Node.js, SQL, NoSQL databases, currently updating skills and working on personal projects.  After a career gap due to work authorization, I am now fully authorized to work and actively building projects to stay current with modern technologies.  
+Senior Software Engineer with experience building enterprise backend systems, event-driven microservices, and full stack business applications using Java and modern distributed technologies.
 
-## 💻 Skills
+I have worked across retail transaction systems, payment integrations, asynchronous messaging platforms, and large-scale risk intelligence processing systems involving Kafka-driven microservices, MongoDB, Neo4j, and REST-based integrations.
 
-**Programming & Web Technologies:** Java, JavaScript (React, Angular, jQuery, JSON), HTML, CSS, Bootstrap  
-**Frameworks & Architecture Concepts:** Vert.x (core, web-client, circuit-breaker, unit), Spring Boot, Microservices Architecture, Client/Server  
-**Design Patterns & Principles:** Factory Pattern, Asynchronous Messaging  
-**Unit Testing:** JUnit, Mockito, Jasmine, Karma
-**Databases & Query Languages:** SQL Server, MySQL, MongoDB (NoSQL), Neo4j (Graph), RDBMS concepts, SQL  
-**Development Tools:** Eclipse, Visual Studio Code, MongoDB Compass  
-**Version Control:** SVN, Bitbucket  
-**Middleware & DevOps Tools:** Apache Kafka, Apache Solr, Apache NiFi, Maven, Ant, Jenkins (CI/CD)
-**Cloud & Infrastructure:** AWS (EC2, DynamoDB, S3, Cloud fundamentals)
+Currently focused on strengthening modern backend engineering skills through hands-on projects involving:
 
-## 🌱 Currently Learning / Working On
-- Building personal projects to strengthen full-stack development skills  
-- Exploring Python and AI technologies for data-driven applications and automation  
-- Experimenting with new tools and frameworks to stay updated in software development
+* Java 21 & Spring Boot
+* Event-Driven Microservices
+* Apache Kafka Messaging
+* REST API Development
+* React Frontend Integration
+* Python Interoperability & AI Exploration
+* AWS & Cloud-Native Engineering Concepts
 
-## 📫 How to reach me
-- Email: manasa.chandrashekar.b@gmail.com  
-- LinkedIn: https://www.linkedin.com/in/manasa-c-s/
-- Portfolio: https://github.com/Manasa-CS  
+---
 
-Thanks for visiting my profile! I’m excited to contribute to projects and collaborate with others in the open-source and software development community. 🚀
+## 💻 Core Technologies
+
+### Backend Engineering
+
+Java, Spring Boot, Vert.x, Node.js, REST APIs, Microservices
+
+### Messaging & Distributed Systems
+
+Apache Kafka, Apache NiFi, Asynchronous Processing, Event-Driven Architecture
+
+### Frontend Development
+
+Angular, React, JavaScript, HTML5, CSS3, Bootstrap
+
+### Databases
+
+SQL Server, MySQL, MongoDB, Neo4j, Apache Solr
+
+### Testing & Development Tools
+
+JUnit, Mockito, Jasmine, Karma, Maven, Jenkins, GitHub, Bitbucket, SVN
+
+### Cloud & DevOps
+
+AWS Fundamentals, Docker, CI/CD Concepts
+
+---
+
+## 🚀 Current Focus
+
+I am actively building projects that combine:
+
+* scalable Java backend systems,
+* modern frontend applications,
+* distributed event processing,
+* and emerging AI-assisted workflows.
+
+Recent work includes backend notification systems, automation utilities, and full stack engineering prototypes designed to showcase modern enterprise development practices.
+
+---
+
+## 📌 Featured Projects
+
+### Notification-Service
+
+Event-driven alerting platform built using Java 21, Spring Boot 4.0.x, and Apache Kafka demonstrating asynchronous producer-consumer workflows and modular notification strategies.
+
+### Python-comeback-journey
+
+Structured hands-on learning repository focused on Python fundamentals, backend interoperability, and AI-oriented engineering exploration.
+
+---
+
+## 📫 Connect With Me
+
+LinkedIn: linkedin.com/in/manasa-c-s
+GitHub: github.com/Manasa-CS
+
+Thanks for visiting my profile!
